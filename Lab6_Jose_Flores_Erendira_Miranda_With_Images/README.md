@@ -130,19 +130,15 @@ The following photographs document the completed hardware setup and LCD output.
 
 ![Robot and LCD wiring](images/robot_and_lcd_wiring.webp)
 
-### Pikachu Original Image
 
 ![Pikachu original image](images/pikachu_original.webp)
 
-### Cat Original Image
 
 ![Cat original image](images/cat_original.webp)
 
-### Sobel Edge-Detected Image
 
 ![Cat Sobel edge image](images/cat_edges.webp)
 
-### Name and Favorite Color Screen
 
 ![Name and favorite color screen](images/name_color_screen.webp)
 
